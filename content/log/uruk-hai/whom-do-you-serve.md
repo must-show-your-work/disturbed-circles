@@ -3,7 +3,7 @@ title = "Whom do you serve?"
 date = 2026-08-25
 +++
 
-{{ youtube(id="9b_lAhksnPqYyu1s") }}
+{{ youtube(id="shz8OzPmHfw") }}
 
 # Dungeon Mastery
 
