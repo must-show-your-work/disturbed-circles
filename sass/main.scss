@@ -378,6 +378,12 @@ main img {
   border-radius: 4px;
 }
 
+// Wrapper from the figure shortcode: a scaled image linking to the original.
+// Block so the img's `margin: auto` centres it rather than sitting inline.
+a.figure {
+  display: block;
+}
+
 // Embedded video, from the youtube shortcode. Same bounds as an image so a
 // 16:9 embed and a 16:9 still occupy the same footprint.
 .video {

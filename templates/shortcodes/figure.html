@@ -1,0 +1,13 @@
+{#- An image scaled for the page, linking to the full-size original. Zola
+    resizes at build time, so only the original is committed.
+
+        {{ figure(path="images/foo.png", alt="what it shows") }}
+
+    `path` is relative to static/. `width` defaults to 1100: twice the widest
+    the image can render, so it stays sharp on a HiDPI screen. -#}
+{% set small = resize_image(path=path, width=width | default(value=1100), op="fit_width") %}
+<a class="figure" href="{{ get_url(path=path) }}">
+  <img src="{{ small.url | safe }}"
+       width="{{ small.width }}" height="{{ small.height }}"
+       alt="{{ alt }}" loading="lazy" decoding="async">
+</a>
