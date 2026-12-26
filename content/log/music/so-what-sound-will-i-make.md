@@ -15,4 +15,3 @@ play three dimensional Twister while playing.
 I do have some old content from a previous iteration of the site which I'll import. I've got a bunch of records left to
 archive. So I'll be bringing those over over time. For now this section will probably be quiet, but eventually I'm
 hoping to make my `Sesshin` style video a more regular occurence.
-
